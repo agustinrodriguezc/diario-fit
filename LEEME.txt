@@ -1,4 +1,4 @@
-DIARIO FIT - cómo publicarla (una sola vez, gratis)
+DIARIO GATITA - cómo publicarla (una sola vez, gratis)
 
 Opción A: GitHub Pages
 1. Entra en github.com con tu cuenta (crea una gratis si no tienes).
