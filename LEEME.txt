@@ -1,0 +1,21 @@
+DIARIO FIT - cómo publicarla (una sola vez, gratis)
+
+Opción A: GitHub Pages
+1. Entra en github.com con tu cuenta (crea una gratis si no tienes).
+2. Crea un repositorio nuevo, público, por ejemplo "diario-fit".
+3. Pulsa "Add file > Upload files" y sube TODOS los archivos de esta carpeta (index.html, sw.js, manifest.webmanifest y las imágenes .png).
+4. En Settings > Pages, elige "Deploy from a branch", rama "main" y carpeta "/ (root)". Guarda.
+5. A los 1-2 minutos tendrás la dirección: https://TU-USUARIO.github.io/diario-fit/
+
+Opción B: Netlify (más rápida)
+1. Entra en app.netlify.com/drop con una cuenta gratuita.
+2. Arrastra la carpeta entera. Te da una dirección web. Guárdala en tu cuenta para que no caduque.
+
+Instalar en su móvil
+- iPhone: abre la dirección en Safari > botón Compartir > "Añadir a pantalla de inicio".
+- Android: abre la dirección en Chrome > menú de tres puntos > "Instalar app" o "Añadir a pantalla de inicio".
+Después se abre desde el icono, sin conexión y sin barra del navegador.
+
+Importante
+- Los datos se guardan SOLO en ese móvil. Desde Historial > "Guardar copia" se crea un archivo para restaurarlo si cambia de móvil.
+- Para cambiar el nombre, el mensaje de bienvenida o la rutina, pídeselo a Claude y vuelve a subir los archivos. Si cambias archivos, sube también un número nuevo de versión en sw.js (CACHE) para que el móvil se actualice.
